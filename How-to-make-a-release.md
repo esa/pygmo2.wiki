@@ -5,6 +5,12 @@ Step-by-step instructions
 
 * Make sure the ``doc/sphinx/changelog.rst`` file is up to date, and that the section title for the new release contains the correct version & date (e.g., "2.2 (unreleased)" is **not** ok, fix it with the appropriate date: "2.2 (2017-05-12)"). If you had to modify the changelog, **commit and push** the changes to the pygmo repository before doing anything else. Although it's tempting, **DO NOT** ``[skip ci]`` in the commit (see the pitfalls section below).
 
+* Make sure that the correct version of pagmo is being used to build pygmo in the manylinux pip packages:
+  
+  https://github.com/esa/pygmo2/blob/master/tools/docker_manylinux.sh
+  
+  If you need to bump up the pagmo version, **commit and push** the changes to the pygmo repository before doing anything else. Although it's tempting, **DO NOT** ``[skip ci]`` in the commit (see the pitfalls section below).
+
 * Create a new release via the webpage https://github.com/esa/pygmo2/releases. It is **very** important that the "Tag version" field in the new release form starts with a ``v``. That is, if you are releasing version ``2.3.4``, the "Tag version" field **must** read ``v2.3.4``.
 
 * The other fields in the new release form are not crucial, but please try at least to be consistent with previous releases :)
