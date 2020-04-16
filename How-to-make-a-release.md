@@ -9,6 +9,7 @@ Step-by-step instructions
   
   https://github.com/esa/pygmo2/blob/master/tools/docker_manylinux.sh
   
+  The correct version is the latest pagmo version at the time of release.
   If you need to bump up the pagmo version, **commit and push** the changes to the pygmo repository before doing anything else. Although it's tempting, **DO NOT** ``[skip ci]`` in the commit (see the pitfalls section below).
 
 * Create a new release via the webpage https://github.com/esa/pygmo2/releases. It is **very** important that the "Tag version" field in the new release form starts with a ``v``. That is, if you are releasing version ``2.3.4``, the "Tag version" field **must** read ``v2.3.4``.
